@@ -12,6 +12,7 @@ function asynchronous_operational_method() {
 	return combined_promise;
 }
 
+
 async function display() {
 	let data = await asynchronous_operational_method();
 	console.log(data);
